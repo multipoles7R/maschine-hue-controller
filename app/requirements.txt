@@ -1,0 +1,21 @@
+# Python dependencies for Maschine Jam + Hue Controller applications
+
+# HTTP requests for Hue API
+requests>=2.31.0
+urllib3>=2.0.0
+
+# MIDI support (optional - only needed if using Maschine Jam)
+python-rtmidi>=1.5.0
+
+# GUI support (only for GUI version)
+# Tkinter is included with Python on most systems
+# If missing, install system package: python3-tk (Linux) or included (macOS/Windows)
+
+# Web server support (only for web version)
+Flask>=3.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Optional: for better console output
+colorama>=0.4.6
